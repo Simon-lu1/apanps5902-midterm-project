@@ -1,0 +1,11 @@
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Course data and generated files
+*.csv
+/part1/samples/
+/part1/models/
+/part1/results/
